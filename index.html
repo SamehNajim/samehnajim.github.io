@@ -95,6 +95,12 @@ footer{background:var(--deeper);color:#fff}footer a{color:#fff}
   <div class="work">
     <article><h3><a href="https://github.com/SamehNajim/dotnet-failure-modes">dotnet-failure-modes</a></h3>
       <p>Common backend failures, each with a test that reproduces it and a test that shows the fix, against real PostgreSQL, Redis and RabbitMQ.</p></article>
+    <article><h3><a href="https://github.com/SamehNajim/dotnet-observability-playbook">dotnet-observability-playbook</a></h3>
+      <p>Why traces, metrics and logs fail to explain an incident. Each problem is shown broken and then fixed by a test.</p></article>
+    <article><h3><a href="https://github.com/SamehNajim/dotnet-rag-starter">dotnet-rag-starter</a></h3>
+      <p>Answers from documents with citations, where vector, full-text and hybrid search are measured on the same questions.</p></article>
+    <article><h3><a href="https://github.com/SamehNajim/mcp-server-dotnet-examples">mcp-server-dotnet-examples</a></h3>
+      <p>An MCP server that stays safe when the model is wrong: tenant isolation, authorization, human approval and prompt injection.</p></article>
     <article><h3><a href="https://github.com/SamehNajim/AIAgent">AIAgent</a></h3>
       <p>A .NET 10 platform for running AI agents, with Clean Architecture, CQRS, a transactional outbox, multi-tenancy and provider failover.</p></article>
     <article><h3><a href="https://github.com/SamehNajim/microservices-kubernetes-journey">microservices-kubernetes-journey</a></h3>
@@ -121,6 +127,8 @@ footer{background:var(--deeper);color:#fff}footer a{color:#fff}
     <li><a href="https://github.com/npgsql/npgsql/pull/6829">npgsql/npgsql: two-phase commit</a>. A failed transaction no longer votes to commit, which could leave half the work saved.</li>
     <li><a href="https://github.com/DapperLib/Dapper/pull/2331">DapperLib/Dapper: unsigned columns</a>. Values above int.MaxValue no longer turn negative in mapped members.</li>
     <li><a href="https://github.com/dotnet/yarp/pull/3099">dotnet/yarp: rate limiter</a>. Delays now use the injected clock, so two skipped tests can run again.</li>
+    <li><a href="https://github.com/dotnet/docs/pull/57305">dotnet/docs: LDAP injection</a>. Repairs a sample that did not compile and shows how to escape a search filter.</li>
+    <li><a href="https://github.com/dotnet/docs/pull/57306">dotnet/docs: static classes</a>. Gives the right reason for analyzer rule CA1052.</li>
     <li><a href="https://github.com/dotnet/docs/pull/57302">dotnet/docs: channels</a>. What a closed channel really does, and when writers feel back pressure.</li>
     <li><a href="https://github.com/dotnet/docs/pull/57301">dotnet/docs: distributed caching</a>. A value can be replaced in one call, without removing it first.</li>
   </ul>
