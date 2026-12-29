@@ -118,6 +118,8 @@ footer{background:var(--deeper);color:#fff}footer a{color:#fff}
 <section class="band"><div class="in">
   <h2>Open-source contributions</h2>
   <ul class="plain">
+    <li><a href="https://github.com/npgsql/npgsql/pull/6829">npgsql/npgsql: two-phase commit</a>. A failed transaction no longer votes to commit, which could leave half the work saved.</li>
+    <li><a href="https://github.com/DapperLib/Dapper/pull/2331">DapperLib/Dapper: unsigned columns</a>. Values above int.MaxValue no longer turn negative in mapped members.</li>
     <li><a href="https://github.com/dotnet/yarp/pull/3099">dotnet/yarp: rate limiter</a>. Delays now use the injected clock, so two skipped tests can run again.</li>
     <li><a href="https://github.com/dotnet/docs/pull/57302">dotnet/docs: channels</a>. What a closed channel really does, and when writers feel back pressure.</li>
     <li><a href="https://github.com/dotnet/docs/pull/57301">dotnet/docs: distributed caching</a>. A value can be replaced in one call, without removing it first.</li>
