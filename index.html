@@ -127,12 +127,13 @@ footer{background:var(--deeper);color:#fff}footer a{color:#fff}
     <li><a href="https://github.com/npgsql/npgsql/pull/6829">npgsql/npgsql: two-phase commit</a>. A failed transaction no longer votes to commit, which could leave half the work saved.</li>
     <li><a href="https://github.com/DapperLib/Dapper/pull/2331">DapperLib/Dapper: unsigned columns</a>. Values above int.MaxValue no longer turn negative in mapped members.</li>
     <li><a href="https://github.com/dotnet/yarp/pull/3099">dotnet/yarp: rate limiter</a>. Delays now use the injected clock, so two skipped tests can run again.</li>
+    <li><a href="https://github.com/dotnet/EntityFramework.Docs/pull/5617">dotnet/EntityFramework.Docs: retried transactions</a>. The async sample could save half the work, or lose a row on a retry.</li>
+    <li><a href="https://github.com/dotnetcore/CAP/pull/1831">dotnetcore/CAP: retry limit</a>. The in-memory storage now saves the retry count, so failed messages stop at the limit.</li>
+    <li><a href="https://github.com/rabbitmq/rabbitmq-website/pull/2769">rabbitmq/rabbitmq-website: .NET examples</a>. Examples for a removed API now compile with the 7.x client.</li>
+    <li><a href="https://github.com/FluentValidation/FluentValidation/pull/2384">FluentValidation: test helper</a>. An error in a nested collection is no longer blamed on its parent.</li>
     <li><a href="https://github.com/dotnet/docs/pull/57305">dotnet/docs: LDAP injection</a>. Repairs a sample that did not compile and shows how to escape a search filter.</li>
-    <li><a href="https://github.com/dotnet/docs/pull/57306">dotnet/docs: static classes</a>. Gives the right reason for analyzer rule CA1052.</li>
-    <li><a href="https://github.com/dotnet/docs/pull/57302">dotnet/docs: channels</a>. What a closed channel really does, and when writers feel back pressure.</li>
-    <li><a href="https://github.com/dotnet/docs/pull/57301">dotnet/docs: distributed caching</a>. A value can be replaced in one call, without removing it first.</li>
   </ul>
-  <p style="margin-top:18px">These are submitted pull requests; each link shows its current state. <a href="https://github.com/SamehNajim/open-source-contributions-log">Full contributions log</a></p>
+  <p style="margin-top:18px">These are selected pull requests that I submitted; each link shows its current state. <a href="https://github.com/SamehNajim/open-source-contributions-log">Full contributions log</a></p>
 </div></section>
 <section class="band"><div class="in">
   <h2>What I work with</h2>
